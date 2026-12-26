@@ -2,6 +2,7 @@
   <strong>English</strong> &nbsp;·&nbsp;
   <a href="./README.zh-CN.md">简体中文</a> &nbsp;·&nbsp;
   <a href="https://pingwenchao.github.io">Portfolio Website ↗</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/pingwenchao">LinkedIn ↗</a> &nbsp;·&nbsp;
   <a href="mailto:pingwenchao2003@outlook.com">Email</a>
 </div>
 
@@ -35,7 +36,7 @@ Computer Science undergraduate at **Universiti Putra Malaysia (UPM)** focusing o
 
 - **Interactive Portfolio**: [pingwenchao.github.io](https://pingwenchao.github.io) *(Bilingual EN / 中文 · Dark & Light Mode)*
 - **Core Interests**: Distributed ledgers & messaging, Multi-agent LLM orchestration, Hybrid RAG, Applied ML & Mobile Systems
-- **Contact**: [pingwenchao2003@outlook.com](mailto:pingwenchao2003@outlook.com)
+- **Connect**: [LinkedIn](https://www.linkedin.com/in/pingwenchao) · [pingwenchao2003@outlook.com](mailto:pingwenchao2003@outlook.com)
 
 ---
 

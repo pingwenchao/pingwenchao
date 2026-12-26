@@ -2,6 +2,7 @@
   <a href="./README.md">English</a> &nbsp;·&nbsp;
   <strong>简体中文</strong> &nbsp;·&nbsp;
   <a href="https://pingwenchao.github.io/?lang=zh">个人作品集网站 ↗</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/pingwenchao">LinkedIn ↗</a> &nbsp;·&nbsp;
   <a href="mailto:pingwenchao2003@outlook.com">邮件联系</a>
 </div>
 
@@ -35,7 +36,7 @@
 
 - **交互式个人网站**：[pingwenchao.github.io](https://pingwenchao.github.io/?lang=zh) *（支持中英一键切换 · 明暗主题自适应）*
 - **关注方向**：分布式账本与消息队列、多智能体 LLM 编排、混合检索 RAG、大数据分析与跨端应用
-- **联系邮箱**：[pingwenchao2003@outlook.com](mailto:pingwenchao2003@outlook.com)
+- **联系方式**：[LinkedIn](https://www.linkedin.com/in/pingwenchao) · [pingwenchao2003@outlook.com](mailto:pingwenchao2003@outlook.com)
 
 ---
 
