@@ -69,9 +69,9 @@ Computer Science undergraduate at **Universiti Putra Malaysia (UPM)** focusing o
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/pingwenchao/Group2_SpendWise">SpendWise</a> &nbsp;<code>Flutter · Dart · v3.0.1</code></h4>
+      <h4><a href="https://github.com/pingwenchao/Group2_SpendWise">SpendWise</a> &nbsp;<code>Flutter · Dart · v3.0.2</code></h4>
       Offline-first student finance &amp; receipt tracker with SQLite local persistence, Firebase cloud sync, and automated Release APK CI/CD.<br /><br />
-      <strong>Highlights:</strong> 8-currency FX · Gemini 2.5 Flash AI advisor &amp; receipt auto-fill · Family Groups AA bill sync · Mint Aura v3 UI · <a href="https://github.com/pingwenchao/Group2_SpendWise/releases/tag/v3.0.1">v3.0.1 Release ↗</a>.
+      <strong>Highlights:</strong> 8-currency FX · Gemini 2.5 Flash AI advisor &amp; receipt auto-fill · Family Groups AA bill sync · Mint Aura v3 UI · <a href="https://github.com/pingwenchao/Group2_SpendWise/releases/tag/v3.0.2">v3.0.2 Release ↗</a>.
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/pingwenchao/CCS4406_Group_Project_Tmall">Tmall Repeat-Buyer Lakehouse</a> &nbsp;<code>PySpark · MongoDB</code></h4>

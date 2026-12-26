@@ -69,9 +69,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/pingwenchao/Group2_SpendWise">SpendWise</a> &nbsp;<code>Flutter · Dart · v3.0.1</code></h4>
+      <h4><a href="https://github.com/pingwenchao/Group2_SpendWise">SpendWise</a> &nbsp;<code>Flutter · Dart · v3.0.2</code></h4>
       离线优先的学生个人财务与小票追踪应用，基于 SQLite 本地存储、Firebase 云同步与自动化 APK 发布流水线。<br /><br />
-      <strong>核心指标：</strong> 8 国汇率换算 · Gemini 2.5 Flash AI 顾问与小票自动填充 · 家庭群组 AA 账单同步 · Mint Aura v3 界面 · <a href="https://github.com/pingwenchao/Group2_SpendWise/releases/tag/v3.0.1">v3.0.1 发布 ↗</a>。
+      <strong>核心指标：</strong> 8 国汇率换算 · Gemini 2.5 Flash AI 顾问与小票自动填充 · 家庭群组 AA 账单同步 · Mint Aura v3 界面 · <a href="https://github.com/pingwenchao/Group2_SpendWise/releases/tag/v3.0.2">v3.0.2 发布 ↗</a>。
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/pingwenchao/CCS4406_Group_Project_Tmall">天猫双十一复购预测湖仓系统</a> &nbsp;<code>PySpark · MongoDB</code></h4>
