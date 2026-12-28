@@ -87,6 +87,7 @@
 
 | 仓库 | 技术栈 | 简介 |
 | --- | --- | --- |
+| [CCS4600-Mini-Project-Group7-LFB](https://github.com/228163-Leo/CCS4600-Mini-Project-Group7-LFB) | Python · Jupyter | 伦敦消防局（LFB）6 分钟 SLA 违约预测与需求预测小组项目，负责 Ch 6 基准建模、数据泄露/SMOTE 消融与 IF-THEN 规则挖掘（[PR #21](https://github.com/228163-Leo/CCS4600-Mini-Project-Group7-LFB/pull/21)） |
 | [hire-candidate-grabber](https://github.com/pingwenchao/hire-candidate-grabber) | JavaScript | 飞书招聘候选人一键采集油猴脚本，将 100 名候选人录入耗时从 30 分钟缩至 1–2 分钟 |
 | [CCS4600-Klang-Valley-Transit-Analytics](https://github.com/pingwenchao/CCS4600-Klang-Valley-Transit-Analytics) | Python · Jupyter | 马来西亚巴生谷公共交通客流分析与 6 个月需求预测（Rapid KL + Open-Meteo） |
 | [CCS4202_GroupProject_ApexAlgorithms-DroneRescue](https://github.com/pingwenchao/CCS4202_GroupProject_ApexAlgorithms-DroneRescue) | Java | 基于 0/1 背包问题的应急无人机救援调度仿真（贪心算法 vs 动态规划） |

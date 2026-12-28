@@ -87,6 +87,7 @@ Computer Science undergraduate at **Universiti Putra Malaysia (UPM)** focusing o
 
 | Repository | Stack | Summary |
 | --- | --- | --- |
+| [CCS4600-Mini-Project-Group7-LFB](https://github.com/228163-Leo/CCS4600-Mini-Project-Group7-LFB) | Python · Jupyter | London Fire Brigade 6-min SLA-breach prediction & demand projection — Ch6 baseline modeling, leakage/SMOTE ablations, and IF-THEN rules ([PR #21](https://github.com/228163-Leo/CCS4600-Mini-Project-Group7-LFB/pull/21)) |
 | [hire-candidate-grabber](https://github.com/pingwenchao/hire-candidate-grabber) | JavaScript | Tampermonkey script for Feishu Hire — cuts 100-candidate logging from ~30 min to 1–2 min with JSON/CSV export |
 | [CCS4600-Klang-Valley-Transit-Analytics](https://github.com/pingwenchao/CCS4600-Klang-Valley-Transit-Analytics) | Python · Jupyter | Klang Valley public transport ridership analytics & 6-month demand projection (Rapid KL + Open-Meteo) |
 | [CCS4202_GroupProject_ApexAlgorithms-DroneRescue](https://github.com/pingwenchao/CCS4202_GroupProject_ApexAlgorithms-DroneRescue) | Java | 0/1 Knapsack simulation for emergency drone rescue scheduling comparing Greedy vs. Dynamic Programming |
